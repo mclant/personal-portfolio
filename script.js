@@ -1,0 +1,3 @@
+// Keep JavaScript optional: all page content and navigation work without it.
+const year = document.getElementById('year');
+if (year) year.textContent = String(new Date().getFullYear());
